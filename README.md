@@ -23,14 +23,19 @@ STEP models, PDF drawings, 3D-printable parts, the machining list, and the BOM a
 | Explore hardware files | [Hardware resources](#hardware-resources) | Available |
 | Find D2W training code | [Kinatric/d2w_rl_lab](https://github.com/Kinatric/d2w_rl_lab) | Training repository |
 | Find D2W deployment code | [Kinatric/rl_sim2real](https://github.com/Kinatric/rl_sim2real) | Deployment repository |
-| Find API code | [Kinatric/api](https://github.com/Kinatric/api) | API repository |
+| Find DDS SDK code | [Kinatric/dds-sdk](https://github.com/Kinatric/dds-sdk) | DDS SDK repository |
+| Find RESTful API code | [Kinatric/restful-api](https://github.com/Kinatric/restful-api) | RESTful API repository |
 | Find Android code | [Kinatric/android](https://github.com/Kinatric/android) | Android repository |
 | Find iOS code | [Kinatric/ios](https://github.com/Kinatric/ios) | iOS repository |
 | Report an issue or contribute | [Contributing](#contributing) | Contributions welcome |
 
-### API Code
+### DDS SDK Code
 
-API code is maintained in [Kinatric/api](https://github.com/Kinatric/api). See that repository's README for API documentation, setup, and usage instructions.
+DDS SDK code is maintained in [Kinatric/dds-sdk](https://github.com/Kinatric/dds-sdk). See that repository's README for SDK documentation, setup, and usage instructions.
+
+### RESTful API Code
+
+RESTful API code is maintained in [Kinatric/restful-api](https://github.com/Kinatric/restful-api). See that repository's README for deployment requirements, configuration, and usage instructions.
 
 ### Android Code
 
