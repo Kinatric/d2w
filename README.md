@@ -10,6 +10,12 @@ D2W is an open-source wheeled robot built on the Kinatric robotics platform. Thi
 
 This repository connects D2W hardware design, motion data, policy training, simulation validation, and deployment resources. Hardware specifications, software dependencies, and compatibility will be documented with the corresponding releases.
 
+## Control and Development Architecture
+
+![Kinatric D2W control and development architecture](assets/architecture/d2w-architecture.png)
+
+Mobile and third-party applications can choose either the RESTful API over HTTP/HTTPS or the DDS SDK. The HTTP server communicates directly with the DDS gateway.
+
 ## Project Status
 
 The project is under development. This repository contains project documentation, CAD resources in [`cad/`](cad/), and a bill of materials in [`bom/`](bom/). D2W training code is maintained in [Kinatric/d2w_rl_lab](https://github.com/Kinatric/d2w_rl_lab), and deployment code is maintained in [Kinatric/rl_sim2real](https://github.com/Kinatric/rl_sim2real). PCB design source remains private and is excluded from the hardware license grant. Assembly instructions have not yet been published.
